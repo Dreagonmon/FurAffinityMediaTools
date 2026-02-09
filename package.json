@@ -1,0 +1,12 @@
+{
+  "scripts": {
+    "lint": "web-ext lint",
+    "run": "web-ext run",
+    "run:android": "web-ext run --target=firefox-android --android-device=192.168.31.10:44793",
+    "build": "web-ext build"
+  },
+  "devDependencies": {
+    "web-ext": "^9.2.0"
+  },
+  "private": true
+}
